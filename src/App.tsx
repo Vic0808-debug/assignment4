@@ -120,7 +120,6 @@ function App() {
         </header>
 
         <section className="hero-album">
-          <img src={currentTrack.cover} alt={`${currentTrack.title} album cover`} />
           <div className="hero-copy">
             <div className="eyebrow"><span>New album</span><b>2026</b></div>
             <h1>{currentTrack.title}</h1>
@@ -136,6 +135,7 @@ function App() {
               <button className="round-button" type="button" aria-label="More options"><Icon name="more" size={19} /></button>
             </div>
           </div>
+          <img src={currentTrack.cover} alt={`${currentTrack.title} album cover`} />
         </section>
 
         <section className="track-section">

@@ -210,7 +210,7 @@ button { cursor: pointer; }
   background: #e9e5dc;
   overflow: hidden;
   display: grid;
-  grid-template-columns: 294px minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1fr) 294px;
   position: relative;
 }
 .hero-album::after {
@@ -218,7 +218,7 @@ button { cursor: pointer; }
   position: absolute;
   width: 250px;
   height: 250px;
-  right: -90px;
+  left: -90px;
   bottom: -155px;
   border: 1px solid rgba(70, 70, 62, 0.08);
   border-radius: 50%;
@@ -385,7 +385,7 @@ input[type='range']::-webkit-slider-thumb {
   .player { grid-template-columns: 160px minmax(260px, 1fr) 120px; padding-inline: 12px; }
   .volume-control { width: 110px; }
   .volume-control input { width: 75px; }
-  .hero-album { grid-template-columns: 250px minmax(0, 1fr); }
+  .hero-album { grid-template-columns: minmax(0, 1fr) 250px; }
   .hero-album > img { width: 250px; height: 294px; }
   .hero-copy { padding-inline: 32px; }
 }
@@ -419,7 +419,7 @@ input[type='range']::-webkit-slider-thumb {
   .top-actions { gap: 6px; }
   .login-button, .signup-button { padding: 0 12px; }
   .login-button svg { display: none; }
-  .hero-album { grid-template-columns: 118px minmax(0, 1fr); min-height: 240px; }
+  .hero-album { grid-template-columns: minmax(0, 1fr) 118px; min-height: 240px; }
   .hero-album > img { width: 118px; height: 240px; }
   .hero-copy { padding: 24px 18px 18px; }
   .hero-copy h1 { font-size: 31px; letter-spacing: -2px; }
