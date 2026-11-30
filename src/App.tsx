@@ -128,7 +128,7 @@ function App() {
               <button className="play-button" type="button" onClick={() => setIsPlaying((value) => !value)}>
                 <span>{isPlaying ? 'Ⅱ' : '▶'}</span>{isPlaying ? 'Pause' : 'Play album'}
               </button>
-              <button className={`round-button ${liked ? 'liked' : ''}`} type="button" onClick={() => setLiked((value) => !value)} aria-label={liked ? 'Remove from favorites' : 'Add to favorites'}>
+              <button className={`round-button like-button ${liked ? 'liked' : ''}`} type="button" onClick={() => setLiked((value) => !value)} aria-label={liked ? 'Remove from favorites' : 'Add to favorites'} aria-pressed={liked}>
                 <Icon name="heart" size={18} />
               </button>
               <button className="round-button" type="button" aria-label="More options"><Icon name="more" size={19} /></button>
@@ -164,7 +164,7 @@ function App() {
         <div className="now-playing">
           <img src={currentTrack.cover} alt="" />
           <div><strong>{currentTrack.title}</strong><span>{currentTrack.artist}</span></div>
-          <button type="button" className={liked ? 'liked' : ''} onClick={() => setLiked((value) => !value)} aria-label="Favorite"><Icon name="heart" size={17} /></button>
+          <button type="button" className={`like-button ${liked ? 'liked' : ''}`} onClick={() => setLiked((value) => !value)} aria-label={liked ? 'Remove from favorites' : 'Add to favorites'} aria-pressed={liked}><Icon name="heart" size={17} /></button>
         </div>
         <div className="player-center">
           <div className="player-controls">

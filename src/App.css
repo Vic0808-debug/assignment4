@@ -256,8 +256,11 @@ button { cursor: pointer; }
   display: grid;
   place-items: center;
 }
-.liked { color: var(--orange) !important; }
-.round-button.liked { background: #fff5f1; border-color: #e6b0a2; }
+.like-button { transition: color 150ms ease, background-color 150ms ease, border-color 150ms ease; }
+.like-button:hover { color: var(--orange) !important; }
+.like-button.liked,
+.like-button.liked:hover { color: #e85d91 !important; }
+.round-button.liked { background: #fff1f6; border-color: #efbdd0; }
 
 .track-section { margin-top: 30px; }
 .section-heading { display: flex; justify-content: space-between; align-items: end; margin-bottom: 12px; }
