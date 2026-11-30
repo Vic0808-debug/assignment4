@@ -139,26 +139,31 @@ button { cursor: pointer; }
   margin-bottom: 24px;
 }
 .search-box {
-  width: 244px;
+  width: 360px;
+  max-width: calc(100% - 150px);
   height: 38px;
-  border: 1px solid var(--line);
+  border: 1px solid var(--orange);
   border-radius: 20px;
-  background: #fff;
+  background: var(--orange);
   display: flex;
   align-items: center;
   gap: 9px;
   padding: 0 13px;
-  color: #aaa;
+  color: #fff;
+  transition: box-shadow 150ms ease;
+}
+.search-box:focus-within {
+  box-shadow: 0 0 0 3px rgba(217, 93, 64, 0.18);
 }
 .search-box input {
   width: 100%;
   border: 0;
   outline: 0;
   background: transparent;
-  color: var(--ink);
+  color: #fff;
   font-size: 12px;
 }
-.search-box input::placeholder { color: #aaa; }
+.search-box input::placeholder { color: rgba(255, 255, 255, 0.78); }
 .top-actions { display: flex; align-items: center; gap: 10px; }
 .icon-button, .upgrade-button {
   height: 38px;
@@ -389,7 +394,7 @@ input[type='range']::-webkit-slider-thumb {
   .nav-item { width: 54px; }
   .content { padding: 16px 14px 32px; }
   .topbar { margin-bottom: 14px; }
-  .search-box { width: 190px; }
+  .search-box { width: 230px; max-width: calc(100% - 52px); }
   .upgrade-button { display: none; }
   .hero-album { grid-template-columns: 118px minmax(0, 1fr); min-height: 240px; }
   .hero-album > img { width: 118px; height: 240px; }
