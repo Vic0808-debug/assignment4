@@ -115,6 +115,7 @@ function App() {
           <div className="top-actions">
             <button type="button" className="icon-button" aria-label="Notifications"><span className="notification-dot" /><Icon name="heart" /></button>
             <button type="button" className="login-button"><Icon name="user" size={16} />Log in</button>
+            <button type="button" className="signup-button">Sign up</button>
           </div>
         </header>
 

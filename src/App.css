@@ -189,7 +189,20 @@ button { cursor: pointer; }
   transition: background 0.2s, color 0.2s, border-color 0.2s;
 }
 .login-button:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
-.login-button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
+.signup-button {
+  height: 38px;
+  padding: 0 18px;
+  border: 1px solid var(--ink);
+  border-radius: 20px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.signup-button:hover { background: var(--orange); border-color: var(--orange); }
+.login-button:focus-visible, .signup-button:focus-visible { outline: 2px solid var(--orange); outline-offset: 2px; }
 
 .hero-album {
   min-height: 294px;
@@ -401,7 +414,11 @@ input[type='range']::-webkit-slider-thumb {
   .content { padding: 16px 14px 32px; }
   .topbar { margin-bottom: 14px; }
   .search-box { width: 190px; }
-  .login-button { padding: 0 14px; }
+  .topbar { gap: 8px; }
+  .search-box { width: auto; flex: 1; min-width: 0; }
+  .top-actions { gap: 6px; }
+  .login-button, .signup-button { padding: 0 12px; }
+  .login-button svg { display: none; }
   .hero-album { grid-template-columns: 118px minmax(0, 1fr); min-height: 240px; }
   .hero-album > img { width: 118px; height: 240px; }
   .hero-copy { padding: 24px 18px 18px; }
